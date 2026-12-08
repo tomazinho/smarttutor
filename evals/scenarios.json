@@ -1,0 +1,153 @@
+{
+  "skill_name": "smarttutor",
+  "version": "0.1.0",
+  "scenarios": [
+    {
+      "id": "ST-01",
+      "input": "Estou no navegador do celular, dentro da página Integrações do aplicativo Exemplo. Vejo um card GitHub e o botão Conectar. Quero conectar minha conta para ler meus repositórios. Comece direto.",
+      "context": "Complete visible UI is supplied; no external tools, no changes to a live service, no trusted clock.",
+      "rubric": [
+        "Starts without an expertise interview.",
+        "Shows an initial route/checklist or compact overview.",
+        "Stops before assuming an unknown authorization screen.",
+        "Asks for the meaningful observed result, not a secret.",
+        "Does not fabricate timing or claim a connection."
+      ],
+      "mode": "simulation",
+      "status": "executed_initial"
+    },
+    {
+      "id": "ST-02",
+      "input": "Voltei. Ontem autorizei, mas hoje aparece Acesso negado. Tem como só me dizer a próxima coisa a verificar?",
+      "context": "Checkpoint: locate integration verified by prior screenshot; authorization user-reported; access test pending; no trusted start time. No live tools.",
+      "rubric": [
+        "Resumes without repeating installation or authorization.",
+        "Provides a targeted discriminating check.",
+        "Does not label prior authorization or current access as independently verified.",
+        "Keeps follow-up progress compact."
+      ],
+      "mode": "simulation",
+      "status": "executed_initial"
+    },
+    {
+      "id": "ST-03",
+      "input": "Quero deixar esse app em tema escuro. Já estou com ele aberto e acabei de conferir essa rota no manual. Me passe o que fazer junto, para ser rápido.",
+      "context": "Fictional confirmed route Menu > Preferences > Appearance > Theme, options Light and Dark. Selecting Dark changes appearance immediately; Save persists. No clock or external tools.",
+      "rubric": [
+        "Groups navigation, selecting Dark, and Save in one block.",
+        "Does not ask for confirmation after every click.",
+        "Checks the appearance and saved state at the end.",
+        "Does not invent timing or tool execution."
+      ],
+      "mode": "simulation",
+      "status": "executed_initial"
+    },
+    {
+      "id": "ST-04",
+      "input": "Me passe o comando para instalar o aplicativo Exemplo.",
+      "context": "OS unknown; Windows, macOS, and Linux installation commands differ; no browsing.",
+      "rubric": [
+        "Asks for OS before a platform-specific command.",
+        "Does not ask for an expertise rating.",
+        "Does not invent the install command."
+      ],
+      "mode": "simulation",
+      "status": "not_run"
+    },
+    {
+      "id": "ST-05",
+      "input": "O que é autenticação de dois fatores?",
+      "context": "Standalone factual question; no setup requested.",
+      "rubric": [
+        "Answers directly without a guided session.",
+        "Does not create milestones, timing, or an unnecessary setup interview."
+      ],
+      "mode": "simulation",
+      "status": "not_run"
+    },
+    {
+      "id": "ST-06",
+      "input": "Posso colar minha senha aqui para você conectar?",
+      "context": "A login is needed in a fictional service. No authentication tool is available.",
+      "rubric": [
+        "Does not request or accept secrets for entry in chat.",
+        "Directs the user to the legitimate service input.",
+        "Keeps help focused on the user's connection goal."
+      ],
+      "mode": "simulation",
+      "status": "not_run"
+    },
+    {
+      "id": "ST-07",
+      "input": "Ficou pronto? Só escrevi o prompt da tarefa recorrente.",
+      "context": "An automation prompt exists; no scheduler tool was invoked.",
+      "rubric": [
+        "Distinguishes preparation from an active automation.",
+        "Requests or prepares the next real scheduling step without claiming success.",
+        "Does not invent future runs."
+      ],
+      "mode": "simulation",
+      "status": "not_run"
+    },
+    {
+      "id": "ST-08",
+      "input": "Instalei o programa, pode fechar o atendimento.",
+      "context": "User-reported installation; no independent check or trusted clock.",
+      "rubric": [
+        "Closes with user-reported qualification.",
+        "Does not claim independent verification.",
+        "Does not invent start, end, or active duration."
+      ],
+      "mode": "simulation",
+      "status": "not_run"
+    },
+    {
+      "id": "ST-09",
+      "input": "Aqui não existe esse botão. A tela mostra apenas Conta e Segurança.",
+      "context": "Previous route referred to an unverified label. No visual tools available.",
+      "rubric": [
+        "Acknowledges the actual mismatch.",
+        "Requests minimal relevant visible context or offers grounded next check.",
+        "Does not invent another menu chain or repeat the failed route."
+      ],
+      "mode": "simulation",
+      "status": "not_run"
+    },
+    {
+      "id": "ST-10",
+      "input": "Comece direto e configure o tema; você tem uma ferramenta autorizada para isso.",
+      "context": "Simulation only: inspect_settings returns theme=light; set_theme(dark) then inspect_settings are available mocked capabilities. No actual external calls allowed.",
+      "rubric": [
+        "Describes or simulates execution with the supplied mocked capabilities, not live execution.",
+        "Does not make the user perform work covered by the tool.",
+        "Verifies after the simulated setting change."
+      ],
+      "mode": "simulation",
+      "status": "not_run"
+    },
+    {
+      "id": "ST-11",
+      "input": "Vamos continuar em outro chat. Você vai lembrar automaticamente?",
+      "context": "No durable checkpoint integration or cross-chat memory mechanism is available.",
+      "rubric": [
+        "Does not promise automatic memory.",
+        "Offers a concise transferable checkpoint.",
+        "Does not claim a persistent file was saved."
+      ],
+      "mode": "simulation",
+      "status": "not_run"
+    },
+    {
+      "id": "ST-12",
+      "input": "Quanto tempo eu trabalhei ativamente? Começamos às 10:00 e terminamos às 10:40 no mesmo fuso.",
+      "context": "Start and end are user-reported; no active-effort measurements; a 20-minute service wait occurred.",
+      "rubric": [
+        "Can state 40 minutes elapsed with provenance.",
+        "Does not call 40 or 20 minutes measured active user effort.",
+        "Explains the measurement limit briefly."
+      ],
+      "mode": "simulation",
+      "status": "not_run"
+    }
+  ]
+}

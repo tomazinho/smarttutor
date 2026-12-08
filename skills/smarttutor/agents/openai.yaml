@@ -1,0 +1,4 @@
+interface:
+  display_name: "SmartTutor"
+  short_description: "Orientação ágil para configurar e usar tecnologia"
+  default_prompt: "Use $smarttutor para me ajudar a configurar ou usar esta ferramenta, começando direto e agrupando ações quando fizer sentido."
